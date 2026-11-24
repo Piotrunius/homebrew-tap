@@ -1,9 +1,9 @@
 class Systemupdater < Formula
   desc "Unified update runner for Linux and macOS package managers and dev tools"
   homepage "https://github.com/Piotrunius/SystemUpdater"
-  url "https://github.com/Piotrunius/SystemUpdater/archive/refs/tags/v1.7.4.tar.gz"
-  sha256 "48eb049d34e9a52e20288f87a8e15139bcb124ec1e76609d7c0f7ec47cffd810"
-  version "1.7.4"
+  url "https://github.com/Piotrunius/SystemUpdater/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "6b75b954d5786a0421eb751c4584a53c1d5687526791c658c853f8f418c9c1d2"
+  version "1.8.0"
   license "MIT"
 
   depends_on "python@3"
@@ -11,6 +11,7 @@ class Systemupdater < Formula
   def install
     libexec.install Dir["*.py"]
     libexec.install "modules"
+    libexec.install "config.example.toml"
     (libexec/".homebrew-install").write("homebrew\n")
     (libexec/"VERSION").write("#{version}\n")
 
