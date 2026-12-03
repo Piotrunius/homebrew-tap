@@ -1,26 +1,29 @@
 # Piotrunius Homebrew Tap
 
-Official Homebrew tap for utilities and tools maintained by [Piotrunius](https://github.com/Piotrunius).
+Official Homebrew tap for utilities and tools maintained by [@Piotrunius](https://github.com/Piotrunius). Formulae in this repository are published and updated automatically via CI/CD workflows from their source repositories.
 
-Formulae in this repository are published and updated automatically via CI/CD workflows from their respective source repositories.
+## Install
 
-## Installation
+Add the tap, trust it, and install a formula:
 
-Install any formula directly:
-
-```bash
-brew install Piotrunius/tap/<formula>
-```
-
-Or add the tap to your Homebrew installation:
-
-```bash
+```sh
 brew tap Piotrunius/tap
+brew trust Piotrunius/tap
 brew install <formula>
 ```
 
-## Available Formulae
+Or install a formula directly:
 
-| Formula | Description | Installation |
+```sh
+brew install Piotrunius/tap/<formula>
+```
+
+## Available formulae
+
+| Formula | Description | Install |
 | :--- | :--- | :--- |
-| [`systemupdater`](Formula/systemupdater.rb) | Unified update runner for Linux package managers and dev tools | `brew install Piotrunius/tap/systemupdater` |
+| [`systemupdater`](Formula/systemupdater.rb) | Unified update runner for Linux and macOS package managers and dev tools | `brew install Piotrunius/tap/systemupdater` |
+
+## License
+
+This tap is maintained by [@Piotrunius](https://github.com/Piotrunius). Individual formulae reference the licenses of their respective upstream repositories.
