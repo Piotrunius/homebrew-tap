@@ -1,9 +1,9 @@
 class Systemupdater < Formula
   desc "Unified update runner for Linux and macOS package managers and dev tools"
   homepage "https://github.com/Piotrunius/SystemUpdater"
-  url "https://github.com/Piotrunius/SystemUpdater/archive/refs/tags/v1.11.0.tar.gz"
-  sha256 "0edc5a4241ea67847e08643be57d1e9a29d73e56288a4d319391815db11eb857"
-  version "1.11.0"
+  url "https://github.com/Piotrunius/SystemUpdater/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "b3054c47f312092f7e492d067eb305d86bd512515c5510d6a4ad6d21b1347718"
+  version "2.0.0"
   license "MIT"
 
   depends_on "python@3"
